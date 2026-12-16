@@ -1,213 +1,246 @@
-# QuoteSphere – Words That Inspire
+# ✨ QuoteSphere – Words That Inspire
 
-> A modern, responsive **Quote Generator with History** built with **Python Flask**, **SQLite**, **HTML5**, **CSS3**, and **Vanilla JavaScript** for the **VirtualWorks Full Stack Development Internship – Task 4**.
+\<p align="center">   \<strong>Discover timeless wisdom. Save your favourite inspiration.\</strong> \</p>
 
----
+\<p align="center">   A simple and elegant Quote Generator application built using Python Flask, SQLite, HTML, CSS, and JavaScript. \</p>
 
-## Live Demo
-
-[![Live Demo](https://img.shields.io/badge/Live%20Demo-QuoteSphere-5b3cc4?style=for-the-badge&logo=render&logoColor=white)](https://YOUR-DEPLOYED-APP-URL)
-
-**[Open QuoteSphere Live App &rarr;](https://YOUR-DEPLOYED-APP-URL)**
+\<p align="center">   \<a href="[https://quotegeneratorwithhistory.onrender.com](https://quotegeneratorwithhistory.onrender.com)">     \<img src="[https://img.shields.io/badge/🚀\_Live_Demo-Visit_QuoteSphere-6C4CE4?style=for-the-badge](https://img.shields.io/badge/🚀_Live_Demo-Visit_QuoteSphere-6C4CE4?style=for-the-badge)" alt="Live Demo">   \</a> \</p>
 
 ---
 
-## Project Overview
+## 🌐 Live Demo
 
-**QuoteSphere** fetches inspiring random quotes from an external API (`https://dummyjson.com/quotes/random`) through a Flask backend, persists every unique quote in a local SQLite database, and displays both the current quote and the 10 most recent saved quotes in a clean, responsive web interface.
+**Try QuoteSphere here:**
 
-The backend handles network timeouts, HTTP errors, invalid JSON, and missing fields gracefully, returning friendly error messages with HTTP `502` while keeping saved history accessible.
+🔗 [https://quotegeneratorwithhistory.onrender.com](https://quotegeneratorwithhistory.onrender.com)
 
----
-
-## Main Features
-
-- **Server-Side Quote Fetching:** Uses Python `requests` with a 5-second timeout and `raise_for_status()`.
-- **SQLite Persistence:** Automatically stores unique quotes (`id`, `text`, `author`, `fetched_at`) across server restarts.
-- **Database-Level Deduplication:** Enforces `UNIQUE (text, author)` with `INSERT OR IGNORE` so duplicate quotes are never saved twice.
-- **Recent 10 Quotes History:** Displays the latest 10 saved quotes in descending order (newest first).
-- **Resilient Error Handling:** Catches `requests.RequestException` and `ValueError`, logs technical details via Flask logging, and returns friendly messages without exposing stack traces.
-- **Modern Responsive UI:** Soft cream, white, and deep navy/purple palette with gradient accents, loading spinner, status feedback, and safe DOM rendering (`textContent` only).
+Generate random inspirational quotes, explore new thoughts, and keep track of your recent favourites.
 
 ---
 
-## Technologies Used
+## 📌 Project Overview
 
-- **Backend:** Python 3, Flask, Requests
-- **Database:** SQLite 3
-- **Frontend:** HTML5, CSS3, Vanilla JavaScript (Fetch API)
-- **Testing:** `mock_quotes_api.py` (official practice API)
+QuoteSphere is a web-based Quote Generator application developed as part of the **VirtualWorks Full Stack Development Internship – Task 4**.
 
----
+The application fetches random quotes from an external API through a Python Flask backend, displays them on the webpage, and automatically saves each newly generated quote in an SQLite database.
 
-## Screenshots
+Users can view their recently generated quotes in a history section, copy quotes to the clipboard, and continue using the application even when the external API is temporarily unavailable.
 
-> Replace the placeholders below with actual screenshots after capturing them.
+## 🎯 Objectives
 
-### 1. Application Homepage / Current Quote
-![QuoteSphere Homepage and Current Quote](screenshots/homepage-current-quote.png)
+- Fetch random quotes from an external API.
+- Display quotes and their respective authors.
+- Store generated quotes permanently using SQLite.
+- Display the latest 10 quotes in the history section.
+- Prevent duplicate quotes from being saved.
+- Handle API failures with friendly error messages.
+- Maintain quote history even after restarting the application.
 
-### 2. Recent Quote History
-![QuoteSphere Recent 10 Quotes History](screenshots/recent-quote-history.png)
+## ⭐ Features
 
-### 3. Friendly API Error Handling
-![QuoteSphere Friendly Error Handling](screenshots/friendly-api-error.png)
+- **Random Quote Generation:** Fetches fresh quotes from an external API.
+- **Quote History:** Displays the 10 most recently saved quotes.
+- **SQLite Database:** Stores quote text, author, and fetched timestamp.
+- **Duplicate Prevention:** Prevents the same quote from being saved more than once.
+- **Copy to Clipboard:** Allows users to copy their favourite quotes.
+- **Error Handling:** Displays a friendly message when the external API is unavailable.
+- **Responsive Interface:** Provides a clean layout across different screen sizes.
+- **Persistent Storage:** Previously saved quotes remain available after restarting the application, provided the deployed database storage is persistent.
 
----
+## 🛠️ Technologies Used
 
-## Project Folder Structure
+| Technology | Purpose                              |
+| ---------- | ------------------------------------ |
+| Python     | Backend programming                  |
+| Flask      | Web framework and API handling       |
+| SQLite     | Database for quote history           |
+| HTML5      | Webpage structure                    |
+| CSS3       | Styling and responsive design        |
+| JavaScript | Frontend interactions                |
+| Requests   | Fetching quotes from an external API |
+| Render     | Application deployment               |
+
+## ⚙️ How It Works
+
+1. The user opens the QuoteSphere application.
+2. The user clicks the **New Quote** button.
+3. The Flask backend sends a request to an external random quote API.
+4. The API returns the quote and author information.
+5. The backend stores the quote in the SQLite database.
+6. Duplicate quotes are prevented from being saved.
+7. The newly fetched quote is displayed on the webpage.
+8. The latest 10 saved quotes are displayed in the history section.
+9. Users can copy the displayed quote using the Copy button.
+
+## 📂 Project Structure
 
 ```text
-QuoteGeneratorWithHistory/
+QuoteSphere/
+│
+├── app.py
+├── requirements.txt
 ├── README.md
-└── virtualworks-full-stack-development-task-4/
-    ├── api_notes.md
-    ├── mock_quotes_api.py
-    ├── no_duplicates.md
-    ├── README.txt
-    ├── README_template.md
-    ├── test_plan.md
-    ├── timeouts_and_errors.md
-    └── starter/
-        ├── .gitignore
-        ├── app.py
-        ├── requirements.txt
-        ├── quotes.db              # Created automatically at runtime
-        └── static/
-            ├── index.html
-            ├── style.css
-            └── app.js
+│
+├── templates/
+│   └── index.html
+│
+├── static/
+│   ├── style.css
+│   └── script.js
+│
+└── quotes.db
 ```
 
----
+*Note: The structure above is illustrative. Adjust the filenames to match your actual GitHub repository.*
 
-## Installation Instructions (Windows)
+## 🚀 Installation and Setup
 
-1. Open PowerShell and navigate to the `starter` directory:
-   ```powershell
-   cd "virtualworks-full-stack-development-task-4\starter"
-   ```
-2. Create a Python virtual environment:
-   ```powershell
-   py -m venv .venv
-   ```
-3. Install dependencies:
-   ```powershell
-   .\.venv\Scripts\python -m pip install -r requirements.txt
-   ```
+Follow these steps to run QuoteSphere locally.
 
----
+### 1. Clone the Repository
 
-## Running the Flask Application
-
-Start the Flask server from `virtualworks-full-stack-development-task-4\starter`:
-
-```powershell
-.\.venv\Scripts\python app.py
+```bash
+git clone https://github.com/Hariezwar/QuoteGeneratorWithHistory.git
 ```
 
-Then open your browser at `http://127.0.0.1:5000`.
+### 2. Navigate to the Project Folder
 
----
-
-## Practice API Testing Instructions
-
-In one terminal, start `mock_quotes_api.py` from `virtualworks-full-stack-development-task-4`:
-
-```powershell
-.\starter\.venv\Scripts\python mock_quotes_api.py
+```bash
+cd QuoteGeneratorWithHistory
 ```
 
-In a second terminal, point `QUOTES_API` to the practice API and run Flask:
+### 3. Create a Virtual Environment (Optional)
 
-```powershell
-cd "virtualworks-full-stack-development-task-4\starter"
-$env:QUOTES_API = "http://127.0.0.1:5055/quotes/random"
-.\.venv\Scripts\python app.py
+```bash
+python -m venv venv
 ```
 
----
+Activate it on Windows:
 
-## API Endpoint Documentation
-
-### `GET /api/quote`
-Fetches a random quote from `QUOTES_API`, saves it to SQLite if unique, and returns:
-- **200 OK:**
-  ```json
-  {
-    "quote": { "text": "...", "author": "..." },
-    "history": [
-      { "id": 1, "text": "...", "author": "...", "fetched_at": "2026-12-16 13:45:00" }
-    ]
-  }
-  ```
-- **502 Bad Gateway** (when the external API fails, times out, or returns invalid data):
-  ```json
-  {
-    "error": "We could not get a new quote right now. Please try again.",
-    "history": [ ... ]
-  }
-  ```
-
-### `GET /api/history`
-Returns the latest 10 saved quotes from SQLite, newest first:
-- **200 OK:** JSON array of quote objects (`id`, `text`, `author`, `fetched_at`).
-
----
-
-## SQLite Database Explanation
-
-The `history` table is initialized automatically by `init_db()` in `app.py`:
-
-```sql
-CREATE TABLE IF NOT EXISTS history (
-    id INTEGER PRIMARY KEY AUTOINCREMENT,
-    text TEXT NOT NULL,
-    author TEXT NOT NULL,
-    fetched_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP,
-    UNIQUE (text, author)
-)
+```bash
+venv\Scripts\activate
 ```
 
-- **Parameterized Queries:** All inserts and reads use `?` placeholders.
-- **Duplicate Prevention:** `UNIQUE (text, author)` combined with `INSERT OR IGNORE` ensures identical quotes are silently ignored at the database level.
+### 4. Install Dependencies
+
+```bash
+pip install -r requirements.txt
+```
+
+### 5. Run the Application
+
+```bash
+python app.py
+```
+
+### 6. Open in Browser
+
+Visit:
+
+```text
+http://127.0.0.1:5000
+```
+
+The QuoteSphere application will now be available locally.
+
+## 🗄️ Database Details
+
+QuoteSphere uses SQLite to maintain the quote history.
+
+The history table stores the following information:
+
+| Field      | Description                           |
+| ---------- | ------------------------------------- |
+| ID         | Unique identifier for each record     |
+| Quote      | Stores the generated quote            |
+| Author     | Stores the quote author's name        |
+| Fetched At | Stores the date and time of retrieval |
+
+The application checks for existing quotes before inserting new records to avoid duplicates.
+
+## 🧪 Testing and Verification
+
+The following requirements should be checked before submission:
+
+- [ ] A new quote is fetched when the New Quote button is clicked.
+- [ ] The quote and author are displayed correctly.
+- [ ] Each quote is saved in the SQLite database.
+- [ ] The latest 10 quotes appear in the history section.
+- [ ] Duplicate quotes are not saved.
+- [ ] A friendly message appears when the external API fails.
+- [ ] The application continues working after an API failure.
+- [ ] Previously saved history remains available after restarting the application.
+- [ ] The Copy button copies the displayed quote successfully.
+
+## 📸 Project Screenshots
+
+### 1. QuoteSphere – Home Page
+
+*The initial application interface before generating a new quote.*
+
+
+
+### 2. Random Quote Generation
+
+*A newly fetched quote with its author displayed on the screen.*
+
+
+
+### 3. Recent Quote History
+
+*Displays the recently generated and saved quotes.*
+
+
+
+### 4. Multiple Quotes Saved
+
+*Demonstrates the history section updating as new quotes are generated.*
+
+
+
+### 5. Copy to Clipboard
+
+*Demonstrates the Copy button and its success message.*
+
+
+
+### 6. Deployed Application
+
+*QuoteSphere running successfully on Render.*
+
+
+
+> **Screenshot instructions:** Create a `screenshots` folder in your repository and upload your screenshots using the filenames shown above. Alternatively, replace each image path with its corresponding GitHub image URL.
+
+## ☁️ Deployment
+
+QuoteSphere is deployed using **Render**.
+
+🔗 **Live Application:** [https://quotegeneratorwithhistory.onrender.com](https://quotegeneratorwithhistory.onrender.com)
+
+The deployed application allows users to access the Quote Generator directly through a web browser without running the project locally.
+
+## 🔮 Future Enhancements
+
+- Add categories such as Motivation, Success, Life, and Wisdom.
+- Allow users to mark quotes as favourites.
+- Add a search option for previously generated quotes.
+- Provide social media sharing options.
+- Introduce a daily quote notification feature.
+
+## 👨‍💻 Internship Details
+
+**Program:** VirtualWorks Full Stack Development Internship
+**Task:** Task 4 – Quote Generator with History
+**Project Name:** QuoteSphere – Words That Inspire
+**Developer:** Hariezwar U
+
+## 📌 Conclusion
+
+QuoteSphere demonstrates the integration of a Flask backend with an external API, SQLite database storage, and an interactive frontend. It provides a simple way to discover inspirational quotes while maintaining a history of previously generated quotes.
 
 ---
 
-## Test Scenarios & Actual Results
-
-All 7 official scenarios from `test_plan.md` were executed against `mock_quotes_api.py`:
-
-| # | Scenario | Command / Action | Actual Result | Status |
-|---|---|---|---|---|
-| 1 | Normal mode | `python mock_quotes_api.py` (5 fetches) | Fetched 5 quotes; history grew to 5 unique entries, newest first. | **Passed** |
-| 2 | Failure mode | `python mock_quotes_api.py --fail 1` | Returned HTTP 502 with friendly error and preserved 5 history items. | **Passed** |
-| 3 | Slow mode | `python mock_quotes_api.py --slow 8` | Timed out cleanly in 5.03s with HTTP 502 and friendly error. | **Passed** |
-| 4 | Repeat mode | `python mock_quotes_api.py --repeat` (10 fetches) | 10 fetches produced 3 unique entries (`<= 3`); no duplicates. | **Passed** |
-| 5 | Invalid JSON mode | `python mock_quotes_api.py --bad-json` | Returned HTTP 502 with friendly error; no crash. | **Passed** |
-| 6 | Restart test | Stop & restart Flask, query `/api/history` | After Flask restart, `/api/history` still returned 3 saved quotes. | **Passed** |
-| 7 | History limit | `python mock_quotes_api.py` (15 fetches) | Fetched 15 quotes; `/api/history` returned 10 (capped at 10). | **Passed** |
-
----
-
-## Deployment Instructions
-
-1. Set the hosting root directory to `virtualworks-full-stack-development-task-4/starter` (which contains `app.py`, `requirements.txt`, and `static/`).
-2. Configure environment variables:
-   - `PORT`: Provided automatically by the hosting platform (defaults to `5000`).
-   - `DB_PATH`: Optional path on a persistent disk (e.g., `/var/data/quotes.db`) so SQLite data survives redeploys.
-   - Leave `FLASK_DEBUG` unset (debug mode is disabled by default in production).
-3. Start command:
-   ```bash
-   python app.py
-   ```
-   The app binds to `0.0.0.0` and reads `PORT` automatically.
-
----
-
-## Learning Outcomes & Acknowledgements
-
-- Built a full-stack Flask + SQLite + Vanilla JS application with clean separation of concerns.
-- Implemented resilient external API integration with timeouts, status checks, and user-friendly error handling.
-- Enforced data integrity and deduplication directly in SQLite.
-- Completed as part of the **VirtualWorks Full Stack Development Internship – Task 4**.
+\<p align="center">
+&#x20; \<strong>✨ Discover. Inspire. Repeat. ✨\</strong>
+\</p>
