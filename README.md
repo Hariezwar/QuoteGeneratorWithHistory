@@ -232,11 +232,6 @@ The following checks help verify the main project requirements:
 <img width="1920" height="1080" alt="Screenshot 2026-12-16 201914" src="https://github.com/user-attachments/assets/aa042a22-7076-4b79-b5c3-d6d8dbc57ae3" />
 
 
-### 6. 🚫 No Repeating Quote
-
-
-
-
 ## ☁️ Deployment
 
 QuoteSphere is deployed using **Render**.
