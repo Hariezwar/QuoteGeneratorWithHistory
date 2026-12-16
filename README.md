@@ -1,76 +1,109 @@
 # 💬 QuoteSphere – Words That Inspire
 
+\<p align="center">   \<img src="[https://img.shields.io/badge/VirtualWorks-Internship-6C4CE4?style=for-the-badge](https://img.shields.io/badge/VirtualWorks-Internship-6C4CE4?style=for-the-badge)" alt="VirtualWorks Internship">   \<img src="[https://img.shields.io/badge/Task-04-2026?style=for-the-badge](https://img.shields.io/badge/Task-04-2026?style=for-the-badge)" alt="Task 4">   \<img src="[https://img.shields.io/badge/Python-Flask-blue?style=for-the-badge&logo=python&logoColor=white](https://img.shields.io/badge/Python-Flask-blue?style=for-the-badge\&logo=python\&logoColor=white)" alt="Python Flask">   \<img src="[https://img.shields.io/badge/Database-SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white](https://img.shields.io/badge/Database-SQLite-003B57?style=for-the-badge\&logo=sqlite\&logoColor=white)" alt="SQLite"> \</p>
+
 \<p align="center">   \<strong>Discover timeless wisdom. Save your favourite inspiration.\</strong> \</p>
 
-\<p align="center">   A simple and elegant Quote Generator application built using Python Flask, SQLite, HTML, CSS, and JavaScript. \</p>
+\<p align="center">   A beautifully designed Quote Generator that brings inspirational thoughts to life. \</p>
 
-\<p align="center">   \<a href="[https://quotegeneratorwithhistory.onrender.com](https://quotegeneratorwithhistory.onrender.com)">     \<img src="[https://img.shields.io/badge/🚀\_Live_Demo-Visit_QuoteSphere-6C4CE4?style=for-the-badge](https://img.shields.io/badge/🚀_Live_Demo-Visit_QuoteSphere-6C4CE4?style=for-the-badge)" alt="Live Demo">   \</a> \</p>
+\<p align="center">
+&#x20; \<a href="[https://quotegeneratorwithhistory.onrender.com](https://quotegeneratorwithhistory.onrender.com)">
+&#x20;   \<img src="[https://img.shields.io/badge/🚀\_EXPLORE_LIVE_DEMO-Visit_QuoteSphere-6C4CE4?style=for-the-badge](https://img.shields.io/badge/🚀_EXPLORE_LIVE_DEMO-Visit_QuoteSphere-6C4CE4?style=for-the-badge)" alt="Explore QuoteSphere">
+&#x20; \</a>
+\</p>
 
 ---
 
 ## 🌐 Live Demo
 
-**Try QuoteSphere here:**
+\<p align="center">
+&#x20; \<a href="[https://quotegeneratorwithhistory.onrender.com](https://quotegeneratorwithhistory.onrender.com)">
+&#x20;   \<img src="[https://img.shields.io/badge/QuoteSphere-Words_That_Inspire-7B61FF?style=for-the-badge&logo=googlechrome&logoColor=white](https://img.shields.io/badge/QuoteSphere-Words_That_Inspire-7B61FF?style=for-the-badge\&logo=googlechrome\&logoColor=white)" alt="QuoteSphere Live">
+&#x20; \</a>
+\</p>
 
-🔗 [https://quotegeneratorwithhistory.onrender.com](https://quotegeneratorwithhistory.onrender.com)
+\<p align="center">
+&#x20; \<strong>🔗 [https://quotegeneratorwithhistory.onrender.com](https://quotegeneratorwithhistory.onrender.com)\</strong>
+\</p>
 
-Generate random inspirational quotes, explore new thoughts, and keep track of your recent favourites.
+Experience QuoteSphere by generating random quotes, discovering inspiring thoughts, and viewing your recently saved quote history.
 
 ---
 
-## 📌 Project Overview
+## 📌 About the Project
 
-QuoteSphere is a web-based Quote Generator application developed as part of the **VirtualWorks Full Stack Development Internship – Task 4**.
+**QuoteSphere – Words That Inspire** is a web-based Quote Generator application developed as part of the **VirtualWorks Full Stack Development Internship – Task 4**.
 
-The application fetches random quotes from an external API through a Python Flask backend, displays them on the webpage, and automatically saves each newly generated quote in an SQLite database.
+The application fetches random inspirational quotes from an external API through a Python Flask backend. Every newly generated quote is stored in an SQLite database, allowing users to view their recent quote history.
 
-Users can view their recently generated quotes in a history section, copy quotes to the clipboard, and continue using the application even when the external API is temporarily unavailable.
+With a clean interface and simple interactions, QuoteSphere makes discovering and keeping inspirational thoughts easy.
 
-## 🎯 Objectives
+## 🎯 Project Objectives
 
 - Fetch random quotes from an external API.
-- Display quotes and their respective authors.
-- Store generated quotes permanently using SQLite.
-- Display the latest 10 quotes in the history section.
+- Display quotes along with their authors.
+- Store generated quotes in an SQLite database.
+- Display the latest 10 quotes in a history section.
 - Prevent duplicate quotes from being saved.
-- Handle API failures with friendly error messages.
-- Maintain quote history even after restarting the application.
+- Handle API failures with friendly messages.
+- Preserve quote history across application restarts when persistent storage is available.
 
-## ⭐ Features
+## ⭐ Key Features
 
-- **Random Quote Generation:** Fetches fresh quotes from an external API.
-- **Quote History:** Displays the 10 most recently saved quotes.
-- **SQLite Database:** Stores quote text, author, and fetched timestamp.
-- **Duplicate Prevention:** Prevents the same quote from being saved more than once.
-- **Copy to Clipboard:** Allows users to copy their favourite quotes.
-- **Error Handling:** Displays a friendly message when the external API is unavailable.
-- **Responsive Interface:** Provides a clean layout across different screen sizes.
-- **Persistent Storage:** Previously saved quotes remain available after restarting the application, provided the deployed database storage is persistent.
+| Feature                 | Description                                            |
+| ----------------------- | ------------------------------------------------------ |
+| 🎲 Random Quotes        | Fetch fresh inspirational quotes from an external API. |
+| 📚 Quote History        | View the latest 10 saved quotes.                       |
+| 💾 SQLite Storage       | Store quote text, author, and retrieval timestamp.     |
+| 🔄 Duplicate Prevention | Avoid saving the same quote more than once.            |
+| 📋 Copy to Clipboard    | Copy the displayed quote with one click.               |
+| ⚠️ Error Handling       | Show friendly messages when the external API fails.    |
+| 📱 Responsive Design    | Enjoy a clean interface across different screen sizes. |
+| 🕒 Saved Timestamps     | Keep track of when quotes were retrieved.              |
 
 ## 🛠️ Technologies Used
 
-| Technology | Purpose                              |
-| ---------- | ------------------------------------ |
-| Python     | Backend programming                  |
-| Flask      | Web framework and API handling       |
-| SQLite     | Database for quote history           |
-| HTML5      | Webpage structure                    |
-| CSS3       | Styling and responsive design        |
-| JavaScript | Frontend interactions                |
-| Requests   | Fetching quotes from an external API |
-| Render     | Application deployment               |
+\<p align="center">   \<img src="[https://skillicons.dev/icons?i=python,flask,html,css,js,sqlite](https://skillicons.dev/icons?i=python,flask,html,css,js,sqlite)" alt="Technologies Used"> \</p>
 
-## ⚙️ How It Works
+| Technology | Purpose                       |
+| ---------- | ----------------------------- |
+| Python     | Backend programming           |
+| Flask      | Backend web framework         |
+| SQLite     | Database management           |
+| HTML5      | Webpage structure             |
+| CSS3       | Styling and responsive layout |
+| JavaScript | Frontend interactions         |
+| Requests   | External API communication    |
+| Render     | Application deployment        |
 
-1. The user opens the QuoteSphere application.
-2. The user clicks the **New Quote** button.
-3. The Flask backend sends a request to an external random quote API.
-4. The API returns the quote and author information.
-5. The backend stores the quote in the SQLite database.
-6. Duplicate quotes are prevented from being saved.
-7. The newly fetched quote is displayed on the webpage.
-8. The latest 10 saved quotes are displayed in the history section.
-9. Users can copy the displayed quote using the Copy button.
+## ⚙️ Application Workflow
+
+```text
+        User Opens QuoteSphere
+                 |
+                 v
+        Clicks "New Quote"
+                 |
+                 v
+       Flask Backend Receives Request
+                 |
+                 v
+       Fetches Quote from External API
+                 |
+                 v
+       Checks for Duplicate Quote
+                 |
+                 v
+       Saves New Quote in SQLite
+                 |
+                 v
+       Displays Quote and Author
+                 |
+                 v
+       Updates Recent 10 Quote History
+```
+
+**Additional functionality:** Users can copy the displayed quote using the Copy button. If the external API is unavailable, the application displays a friendly message instead of an error page.
 
 ## 📂 Project Structure
 
@@ -91,25 +124,25 @@ QuoteSphere/
 └── quotes.db
 ```
 
-*Note: The structure above is illustrative. Adjust the filenames to match your actual GitHub repository.*
+*Note: This is an illustrative project structure. Update the filenames to match your actual repository.*
 
 ## 🚀 Installation and Setup
 
-Follow these steps to run QuoteSphere locally.
+Follow these steps to run QuoteSphere on your local machine.
 
-### 1. Clone the Repository
+**1. Clone the repository**
 
 ```bash
 git clone https://github.com/Hariezwar/QuoteGeneratorWithHistory.git
 ```
 
-### 2. Navigate to the Project Folder
+**2. Navigate to the project directory**
 
 ```bash
 cd QuoteGeneratorWithHistory
 ```
 
-### 3. Create a Virtual Environment (Optional)
+**3. Create a virtual environment (optional)**
 
 ```bash
 python -m venv venv
@@ -121,126 +154,148 @@ Activate it on Windows:
 venv\Scripts\activate
 ```
 
-### 4. Install Dependencies
+**4. Install the required dependencies**
 
 ```bash
 pip install -r requirements.txt
 ```
 
-### 5. Run the Application
+**5. Start the Flask application**
 
 ```bash
 python app.py
 ```
 
-### 6. Open in Browser
+**6. Open the application**
 
-Visit:
+Visit the following address in your browser:
 
 ```text
 http://127.0.0.1:5000
 ```
 
-The QuoteSphere application will now be available locally.
+\<p align="center">
+&#x20; \<strong>🎉 QuoteSphere is ready to use!\</strong>
+\</p>
 
-## 🗄️ Database Details
+## 🗄️ Database Design
 
-QuoteSphere uses SQLite to maintain the quote history.
-
-The history table stores the following information:
+QuoteSphere uses **SQLite** to store the generated quote history.
 
 | Field      | Description                           |
 | ---------- | ------------------------------------- |
-| ID         | Unique identifier for each record     |
+| ID         | Unique identifier for each quote      |
 | Quote      | Stores the generated quote            |
-| Author     | Stores the quote author's name        |
+| Author     | Stores the author's name              |
 | Fetched At | Stores the date and time of retrieval |
 
-The application checks for existing quotes before inserting new records to avoid duplicates.
+The application checks whether a quote already exists before inserting it into the database, helping prevent duplicate records.
 
 ## 🧪 Testing and Verification
 
-The following requirements should be checked before submission:
+The following checks help verify the main project requirements:
 
-- [ ] A new quote is fetched when the New Quote button is clicked.
-- [ ] The quote and author are displayed correctly.
-- [ ] Each quote is saved in the SQLite database.
-- [ ] The latest 10 quotes appear in the history section.
-- [ ] Duplicate quotes are not saved.
-- [ ] A friendly message appears when the external API fails.
-- [ ] The application continues working after an API failure.
-- [ ] Previously saved history remains available after restarting the application.
-- [ ] The Copy button copies the displayed quote successfully.
+- [ ] Generate a new random quote successfully.
+- [ ] Display the quote and its author.
+- [ ] Save generated quotes in SQLite.
+- [ ] Display the latest 10 saved quotes.
+- [ ] Prevent duplicate quotes from being saved.
+- [ ] Display a friendly message when the API fails.
+- [ ] Keep the application working during API failure.
+- [ ] Verify history persistence after restarting the application.
+- [ ] Verify the Copy button functionality.
 
 ## 📸 Project Screenshots
 
-### 1. QuoteSphere – Home Page
+\<p align="center">
+&#x20; \<strong>Take a look at QuoteSphere in action!\</strong>
+\</p>
 
-*The initial application interface before generating a new quote.*
+### 1. 🏠 Home Page
 
+\<p align="center">   \<img src="screenshots/homepage.png" alt="QuoteSphere Homepage" width="85%"> \</p>
 
+\<p align="center">   \<em>The QuoteSphere landing page with its clean and elegant interface.\</em> \</p>
 
-### 2. Random Quote Generation
+### 2. ✨ Random Quote Generation
 
-*A newly fetched quote with its author displayed on the screen.*
+\<p align="center">   \<img src="screenshots/random-quote.png" alt="Random Quote Generation" width="85%"> \</p>
 
+\<p align="center">   \<em>A fresh inspirational quote displayed with its author's name.\</em> \</p>
 
+### 3. 📚 Recent Quote History
 
-### 3. Recent Quote History
+\<p align="center">   \<img src="screenshots/quote-history.png" alt="Recent Quote History" width="85%"> \</p>
 
-*Displays the recently generated and saved quotes.*
+\<p align="center">   \<em>The application displays recently generated and saved quotes.\</em> \</p>
 
+### 4. 🔄 Multiple Quotes Saved
 
+\<p align="center">   \<img src="screenshots/multiple-quotes.png" alt="Multiple Quotes Saved" width="85%"> \</p>
 
-### 4. Multiple Quotes Saved
+\<p align="center">   \<em>Quote history updates as new quotes are generated.\</em> \</p>
 
-*Demonstrates the history section updating as new quotes are generated.*
+### 5. 📋 Copy to Clipboard
 
+\<p align="center">   \<img src="screenshots/copy-quote.png" alt="Copy Quote" width="85%"> \</p>
 
+\<p align="center">   \<em>Copy a favourite quote with a single click.\</em> \</p>
 
-### 5. Copy to Clipboard
+### 6. ☁️ Live Application
 
-*Demonstrates the Copy button and its success message.*
+\<p align="center">
+&#x20; \<img src="screenshots/live-demo.png" alt="QuoteSphere Deployed Application" width="85%">
+\</p>
 
+\<p align="center">
+&#x20; \<em>QuoteSphere deployed and accessible through Render.\</em>
+\</p>
 
-
-### 6. Deployed Application
-
-*QuoteSphere running successfully on Render.*
-
-
-
-> **Screenshot instructions:** Create a `screenshots` folder in your repository and upload your screenshots using the filenames shown above. Alternatively, replace each image path with its corresponding GitHub image URL.
+> **To add your screenshots:** Create a folder named `screenshots` in your GitHub repository. Upload your images using the filenames shown above, or replace the image paths with the corresponding GitHub image URLs.
 
 ## ☁️ Deployment
 
 QuoteSphere is deployed using **Render**.
 
-🔗 **Live Application:** [https://quotegeneratorwithhistory.onrender.com](https://quotegeneratorwithhistory.onrender.com)
+\<p align="center">   \<a href="[https://quotegeneratorwithhistory.onrender.com](https://quotegeneratorwithhistory.onrender.com)">     \<img src="[https://img.shields.io/badge/🌍\_OPEN_QUOTESPHERe-Live_Application-6C4CE4?style=for-the-badge](https://img.shields.io/badge/🌍_OPEN_QUOTESPHERe-Live_Application-6C4CE4?style=for-the-badge)" alt="Open Live Application">   \</a> \</p>
 
-The deployed application allows users to access the Quote Generator directly through a web browser without running the project locally.
+The deployed application allows users to generate and explore quotes directly through a web browser without setting up the project locally.
 
 ## 🔮 Future Enhancements
 
-- Add categories such as Motivation, Success, Life, and Wisdom.
+- Add quote categories such as Motivation, Success, Life, and Wisdom.
 - Allow users to mark quotes as favourites.
-- Add a search option for previously generated quotes.
-- Provide social media sharing options.
-- Introduce a daily quote notification feature.
+- Add search functionality for saved quotes.
+- Introduce social media sharing options.
+- Add a daily inspirational quote feature.
 
-## 👨‍💻 Internship Details
+## 👨‍💻 Internship Information
 
-**Program:** VirtualWorks Full Stack Development Internship
-**Task:** Task 4 – Quote Generator with History
-**Project Name:** QuoteSphere – Words That Inspire
-**Developer:** Hariezwar U
+\<p align="center">
+&#x20; \<strong>VirtualWorks – Full Stack Development Internship\</strong>
+\</p>
+
+| Detail           | Information                      |
+| ---------------- | -------------------------------- |
+| Internship       | Full Stack Development           |
+| Organization     | VirtualWorks                     |
+| Task Number      | Task 4                           |
+| Project Title    | Quote Generator with History     |
+| Application Name | QuoteSphere – Words That Inspire |
+| Developer        | Hariezwar U                      |
 
 ## 📌 Conclusion
 
-QuoteSphere demonstrates the integration of a Flask backend with an external API, SQLite database storage, and an interactive frontend. It provides a simple way to discover inspirational quotes while maintaining a history of previously generated quotes.
+QuoteSphere demonstrates the practical integration of a Python Flask backend, external API communication, SQLite database storage, and an interactive frontend.
+
+The project provides a simple and user-friendly platform for discovering inspirational quotes while maintaining a history of previously generated thoughts.
 
 ---
 
 \<p align="center">
 &#x20; \<strong>✨ Discover. Inspire. Repeat. ✨\</strong>
+\</p>
+
+\<p align="center">
+&#x20; Made with ❤️ as part of the VirtualWorks Full Stack Development Internship.
 \</p>
