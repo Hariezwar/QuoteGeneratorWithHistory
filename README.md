@@ -1,4 +1,4 @@
-# ✨ QuoteSphere – Words That Inspire
+# 💬 QuoteSphere – Words That Inspire
 
 \<p align="center">   \<strong>Discover timeless wisdom. Save your favourite inspiration.\</strong> \</p>
 
