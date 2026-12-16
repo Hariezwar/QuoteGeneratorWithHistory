@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>QuoteSphere – Words That Inspire</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,600;0,700;1,500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+  <div class="ambient-bg" aria-hidden="true">
+    <div class="orb orb-1"></div>
+    <div class="orb orb-2"></div>
+  </div>
+
+  <div class="page-shell">
+    <header class="hero-header">
+      <div class="brand-pill">
+        <span class="pulse-dot" aria-hidden="true"></span>
+        <span>QuoteSphere</span>
+      </div>
+      <h1>Words That Inspire</h1>
+      <p class="tagline">Pause, breathe, and let a single timeless thought spark your next great step.</p>
+    </header>
+
+    <main>
+      <section class="quote-section" aria-label="Current Quote">
+        <div class="quote-card" id="quote-card">
+          <div class="card-top-bar">
+            <span class="spotlight-label">Spotlight Inspiration</span>
+            <span class="quote-mark" aria-hidden="true">&ldquo;</span>
+          </div>
+
+          <div class="quote-placeholder" id="quote-placeholder">
+            <p class="placeholder-lead">Your next spark of wisdom awaits.</p>
+            <p class="placeholder-sub">Click <strong>New Quote</strong> below to discover a fresh thought.</p>
+          </div>
+
+          <figure class="quote" id="quote" hidden>
+            <blockquote id="quote-text"></blockquote>
+            <figcaption id="quote-author"></figcaption>
+          </figure>
+
+          <div class="quote-actions">
+            <button id="next" type="button" class="btn-primary">
+              <span class="btn-spinner" id="btn-spinner" hidden aria-hidden="true"></span>
+              <span id="btn-label">New Quote</span>
+            </button>
+
+            <div class="secondary-actions" id="secondary-actions" hidden>
+              <button id="copy-btn" type="button" class="btn-ghost" title="Copy quote to clipboard">
+                Copy
+              </button>
+            </div>
+          </div>
+
+          <p id="message" class="status-message" role="status" aria-live="polite"></p>
+        </div>
+      </section>
+
+      <section class="history-section" aria-label="Recent 10 Quotes">
+        <div class="section-header">
+          <div>
+            <h2>Recent 10 Quotes</h2>
+            <p class="section-sub">Your personal collection of saved inspiration</p>
+          </div>
+          <span class="history-count" id="history-count">0 saved</span>
+        </div>
+
+        <div class="empty-history" id="empty-history">
+          <p>No quotes saved yet.</p>
+        </div>
+
+        <ol id="history" class="history-list"></ol>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <p>VirtualWorks Full Stack Development Internship &ndash; Task 4</p>
+    </footer>
+  </div>
+
+  <script src="/static/app.js"></script>
+</body>
+</html>
