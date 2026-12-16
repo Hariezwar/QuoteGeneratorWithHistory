@@ -206,17 +206,12 @@ The following checks help verify the main project requirements:
 
 ## 📸 Project Screenshots
 
-<p align="center">
-  <strong>Take a look at QuoteSphere in action!</strong>
-</p>
-
 ### 1. 🏠 Home Page
 
 <p align="center">
   <img src="screenshots/homepage.png" alt="QuoteSphere Homepage" width="90%">
 </p>
 
-<p align="center"><em>The QuoteSphere landing page with its clean and elegant interface.</em></p>
 
 ### 2. ✨ Random Quote Generation
 
