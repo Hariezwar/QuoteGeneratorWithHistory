@@ -1,30 +1,39 @@
 # 💬 QuoteSphere – Words That Inspire
 
-\<p align="center">   \<img src="[https://img.shields.io/badge/VirtualWorks-Internship-6C4CE4?style=for-the-badge](https://img.shields.io/badge/VirtualWorks-Internship-6C4CE4?style=for-the-badge)" alt="VirtualWorks Internship">   \<img src="[https://img.shields.io/badge/Task-04-2026?style=for-the-badge](https://img.shields.io/badge/Task-04-2026?style=for-the-badge)" alt="Task 4">   \<img src="[https://img.shields.io/badge/Python-Flask-blue?style=for-the-badge&logo=python&logoColor=white](https://img.shields.io/badge/Python-Flask-blue?style=for-the-badge\&logo=python\&logoColor=white)" alt="Python Flask">   \<img src="[https://img.shields.io/badge/Database-SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white](https://img.shields.io/badge/Database-SQLite-003B57?style=for-the-badge\&logo=sqlite\&logoColor=white)" alt="SQLite"> \</p>
+<p align="center">
+  <img src="https://img.shields.io/badge/VirtualWorks-Internship-6C4CE4?style=for-the-badge" alt="VirtualWorks Internship">
+  <img src="https://img.shields.io/badge/Task-04-2026?style=for-the-badge" alt="Task 4">
+  <img src="https://img.shields.io/badge/Python-Flask-blue?style=for-the-badge&logo=python&logoColor=white" alt="Python Flask">
+  <img src="https://img.shields.io/badge/Database-SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white" alt="SQLite">
+</p>
 
-\<p align="center">   \<strong>Discover timeless wisdom. Save your favourite inspiration.\</strong> \</p>
+<p align="center">
+  <strong>Discover timeless wisdom. Save your favourite inspiration.</strong>
+</p>
 
-\<p align="center">   A beautifully designed Quote Generator that brings inspirational thoughts to life. \</p>
+<p align="center">
+  A beautifully designed Quote Generator that brings inspirational thoughts to life.
+</p>
 
-\<p align="center">
-&#x20; \<a href="[https://quotegeneratorwithhistory.onrender.com](https://quotegeneratorwithhistory.onrender.com)">
-&#x20;   \<img src="[https://img.shields.io/badge/🚀\_EXPLORE_LIVE_DEMO-Visit_QuoteSphere-6C4CE4?style=for-the-badge](https://img.shields.io/badge/🚀_EXPLORE_LIVE_DEMO-Visit_QuoteSphere-6C4CE4?style=for-the-badge)" alt="Explore QuoteSphere">
-&#x20; \</a>
-\</p>
+<p align="center">
+  <a href="https://quotegeneratorwithhistory.onrender.com">
+    <img src="https://img.shields.io/badge/🚀_EXPLORE_LIVE_DEMO-Visit_QuoteSphere-6C4CE4?style=for-the-badge" alt="Explore QuoteSphere">
+  </a>
+</p>
 
 ---
 
 ## 🌐 Live Demo
 
-\<p align="center">
-&#x20; \<a href="[https://quotegeneratorwithhistory.onrender.com](https://quotegeneratorwithhistory.onrender.com)">
-&#x20;   \<img src="[https://img.shields.io/badge/QuoteSphere-Words_That_Inspire-7B61FF?style=for-the-badge&logo=googlechrome&logoColor=white](https://img.shields.io/badge/QuoteSphere-Words_That_Inspire-7B61FF?style=for-the-badge\&logo=googlechrome\&logoColor=white)" alt="QuoteSphere Live">
-&#x20; \</a>
-\</p>
+<p align="center">
+  <a href="https://quotegeneratorwithhistory.onrender.com">
+    <img src="https://img.shields.io/badge/QuoteSphere-Words_That_Inspire-7B61FF?style=for-the-badge&logo=googlechrome&logoColor=white" alt="QuoteSphere Live">
+  </a>
+</p>
 
-\<p align="center">
-&#x20; \<strong>🔗 [https://quotegeneratorwithhistory.onrender.com](https://quotegeneratorwithhistory.onrender.com)\</strong>
-\</p>
+<p align="center">
+  <strong>🔗 <a href="https://quotegeneratorwithhistory.onrender.com">Open QuoteSphere</a></strong>
+</p>
 
 Experience QuoteSphere by generating random quotes, discovering inspiring thoughts, and viewing your recently saved quote history.
 
@@ -50,31 +59,33 @@ With a clean interface and simple interactions, QuoteSphere makes discovering an
 
 ## ⭐ Key Features
 
-| Feature                 | Description                                            |
-| ----------------------- | ------------------------------------------------------ |
-| 🎲 Random Quotes        | Fetch fresh inspirational quotes from an external API. |
-| 📚 Quote History        | View the latest 10 saved quotes.                       |
-| 💾 SQLite Storage       | Store quote text, author, and retrieval timestamp.     |
-| 🔄 Duplicate Prevention | Avoid saving the same quote more than once.            |
-| 📋 Copy to Clipboard    | Copy the displayed quote with one click.               |
-| ⚠️ Error Handling       | Show friendly messages when the external API fails.    |
-| 📱 Responsive Design    | Enjoy a clean interface across different screen sizes. |
-| 🕒 Saved Timestamps     | Keep track of when quotes were retrieved.              |
+| Feature | Description |
+|---|---|
+| 🎲 Random Quotes | Fetch fresh inspirational quotes from an external API. |
+| 📚 Quote History | View the latest 10 saved quotes. |
+| 💾 SQLite Storage | Store quote text, author, and retrieval timestamp. |
+| 🔄 Duplicate Prevention | Avoid saving the same quote more than once. |
+| 📋 Copy to Clipboard | Copy the displayed quote with one click. |
+| ⚠️ Error Handling | Show friendly messages when the external API fails. |
+| 📱 Responsive Design | Enjoy a clean interface across different screen sizes. |
+| 🕒 Saved Timestamps | Keep track of when quotes were retrieved. |
 
 ## 🛠️ Technologies Used
 
-\<p align="center">   \<img src="[https://skillicons.dev/icons?i=python,flask,html,css,js,sqlite](https://skillicons.dev/icons?i=python,flask,html,css,js,sqlite)" alt="Technologies Used"> \</p>
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=python,flask,html,css,js,sqlite" alt="Technologies Used">
+</p>
 
-| Technology | Purpose                       |
-| ---------- | ----------------------------- |
-| Python     | Backend programming           |
-| Flask      | Backend web framework         |
-| SQLite     | Database management           |
-| HTML5      | Webpage structure             |
-| CSS3       | Styling and responsive layout |
-| JavaScript | Frontend interactions         |
-| Requests   | External API communication    |
-| Render     | Application deployment        |
+| Technology | Purpose |
+|---|---|
+| Python | Backend programming |
+| Flask | Backend web framework |
+| SQLite | Database management |
+| HTML5 | Webpage structure |
+| CSS3 | Styling and responsive layout |
+| JavaScript | Frontend interactions |
+| Requests | External API communication |
+| Render | Application deployment |
 
 ## ⚙️ Application Workflow
 
@@ -82,7 +93,7 @@ With a clean interface and simple interactions, QuoteSphere makes discovering an
         User Opens QuoteSphere
                  |
                  v
-        Clicks "New Quote"
+          Clicks "New Quote"
                  |
                  v
        Flask Backend Receives Request
@@ -91,7 +102,7 @@ With a clean interface and simple interactions, QuoteSphere makes discovering an
        Fetches Quote from External API
                  |
                  v
-       Checks for Duplicate Quote
+          Checks for Duplicate
                  |
                  v
        Saves New Quote in SQLite
@@ -124,7 +135,7 @@ QuoteSphere/
 └── quotes.db
 ```
 
-*Note: This is an illustrative project structure. Update the filenames to match your actual repository.*
+*Note: Update this structure if your actual repository uses different filenames or folders.*
 
 ## 🚀 Installation and Setup
 
@@ -168,25 +179,25 @@ python app.py
 
 **6. Open the application**
 
-Visit the following address in your browser:
+Visit:
 
 ```text
 http://127.0.0.1:5000
 ```
 
-\<p align="center">
-&#x20; \<strong>🎉 QuoteSphere is ready to use!\</strong>
-\</p>
+<p align="center">
+  <strong>🎉 QuoteSphere is ready to use!</strong>
+</p>
 
 ## 🗄️ Database Design
 
 QuoteSphere uses **SQLite** to store the generated quote history.
 
-| Field      | Description                           |
-| ---------- | ------------------------------------- |
-| ID         | Unique identifier for each quote      |
-| Quote      | Stores the generated quote            |
-| Author     | Stores the author's name              |
+| Field | Description |
+|---|---|
+| ID | Unique identifier for each quote |
+| Quote | Stores the generated quote |
+| Author | Stores the author's name |
 | Fetched At | Stores the date and time of retrieval |
 
 The application checks whether a quote already exists before inserting it into the database, helping prevent duplicate records.
@@ -207,57 +218,69 @@ The following checks help verify the main project requirements:
 
 ## 📸 Project Screenshots
 
-\<p align="center">
-&#x20; \<strong>Take a look at QuoteSphere in action!\</strong>
-\</p>
+<p align="center">
+  <strong>Take a look at QuoteSphere in action!</strong>
+</p>
 
 ### 1. 🏠 Home Page
 
-\<p align="center">   \<img src="screenshots/homepage.png" alt="QuoteSphere Homepage" width="85%"> \</p>
+<p align="center">
+  <img src="screenshots/homepage.png" alt="QuoteSphere Homepage" width="90%">
+</p>
 
-\<p align="center">   \<em>The QuoteSphere landing page with its clean and elegant interface.\</em> \</p>
+<p align="center"><em>The QuoteSphere landing page with its clean and elegant interface.</em></p>
 
 ### 2. ✨ Random Quote Generation
 
-\<p align="center">   \<img src="screenshots/random-quote.png" alt="Random Quote Generation" width="85%"> \</p>
+<p align="center">
+  <img src="screenshots/random-quote.png" alt="Random Quote Generation" width="90%">
+</p>
 
-\<p align="center">   \<em>A fresh inspirational quote displayed with its author's name.\</em> \</p>
+<p align="center"><em>A fresh inspirational quote displayed with its author's name.</em></p>
 
 ### 3. 📚 Recent Quote History
 
-\<p align="center">   \<img src="screenshots/quote-history.png" alt="Recent Quote History" width="85%"> \</p>
+<p align="center">
+  <img src="screenshots/quote-history.png" alt="Recent Quote History" width="90%">
+</p>
 
-\<p align="center">   \<em>The application displays recently generated and saved quotes.\</em> \</p>
+<p align="center"><em>The application displays recently generated and saved quotes.</em></p>
 
 ### 4. 🔄 Multiple Quotes Saved
 
-\<p align="center">   \<img src="screenshots/multiple-quotes.png" alt="Multiple Quotes Saved" width="85%"> \</p>
+<p align="center">
+  <img src="screenshots/multiple-quotes.png" alt="Multiple Quotes Saved" width="90%">
+</p>
 
-\<p align="center">   \<em>Quote history updates as new quotes are generated.\</em> \</p>
+<p align="center"><em>Quote history updates as new quotes are generated.</em></p>
 
 ### 5. 📋 Copy to Clipboard
 
-\<p align="center">   \<img src="screenshots/copy-quote.png" alt="Copy Quote" width="85%"> \</p>
+<p align="center">
+  <img src="screenshots/copy-quote.png" alt="Copy Quote" width="90%">
+</p>
 
-\<p align="center">   \<em>Copy a favourite quote with a single click.\</em> \</p>
+<p align="center"><em>Copy a favourite quote with a single click.</em></p>
 
 ### 6. ☁️ Live Application
 
-\<p align="center">
-&#x20; \<img src="screenshots/live-demo.png" alt="QuoteSphere Deployed Application" width="85%">
-\</p>
+<p align="center">
+  <img src="screenshots/live-demo.png" alt="QuoteSphere Deployed Application" width="90%">
+</p>
 
-\<p align="center">
-&#x20; \<em>QuoteSphere deployed and accessible through Render.\</em>
-\</p>
+<p align="center"><em>QuoteSphere deployed and accessible through Render.</em></p>
 
-> **To add your screenshots:** Create a folder named `screenshots` in your GitHub repository. Upload your images using the filenames shown above, or replace the image paths with the corresponding GitHub image URLs.
+> **Adding screenshots:** Create a folder named `screenshots` in your GitHub repository and upload your images using the filenames shown above. Alternatively, replace the image paths with your uploaded GitHub image URLs.
 
 ## ☁️ Deployment
 
 QuoteSphere is deployed using **Render**.
 
-\<p align="center">   \<a href="[https://quotegeneratorwithhistory.onrender.com](https://quotegeneratorwithhistory.onrender.com)">     \<img src="[https://img.shields.io/badge/🌍\_OPEN_QUOTESPHERe-Live_Application-6C4CE4?style=for-the-badge](https://img.shields.io/badge/🌍_OPEN_QUOTESPHERe-Live_Application-6C4CE4?style=for-the-badge)" alt="Open Live Application">   \</a> \</p>
+<p align="center">
+  <a href="https://quotegeneratorwithhistory.onrender.com">
+    <img src="https://img.shields.io/badge/🌍_OPEN_QUOTESPHERe-Live_Application-6C4CE4?style=for-the-badge" alt="Open Live Application">
+  </a>
+</p>
 
 The deployed application allows users to generate and explore quotes directly through a web browser without setting up the project locally.
 
@@ -271,18 +294,18 @@ The deployed application allows users to generate and explore quotes directly th
 
 ## 👨‍💻 Internship Information
 
-\<p align="center">
-&#x20; \<strong>VirtualWorks – Full Stack Development Internship\</strong>
-\</p>
+<p align="center">
+  <strong>VirtualWorks – Full Stack Development Internship</strong>
+</p>
 
-| Detail           | Information                      |
-| ---------------- | -------------------------------- |
-| Internship       | Full Stack Development           |
-| Organization     | VirtualWorks                     |
-| Task Number      | Task 4                           |
-| Project Title    | Quote Generator with History     |
+| Detail | Information |
+|---|---|
+| Internship | Full Stack Development |
+| Organization | VirtualWorks |
+| Task Number | Task 4 |
+| Project Title | Quote Generator with History |
 | Application Name | QuoteSphere – Words That Inspire |
-| Developer        | Hariezwar U                      |
+| Developer | Hariezwar U |
 
 ## 📌 Conclusion
 
@@ -292,10 +315,10 @@ The project provides a simple and user-friendly platform for discovering inspira
 
 ---
 
-\<p align="center">
-&#x20; \<strong>✨ Discover. Inspire. Repeat. ✨\</strong>
-\</p>
+<p align="center">
+  <strong>✨ Discover. Inspire. Repeat. ✨</strong>
+</p>
 
-\<p align="center">
-&#x20; Made with ❤️ as part of the VirtualWorks Full Stack Development Internship.
-\</p>
+<p align="center">
+  Made with ❤️ as part of the VirtualWorks Full Stack Development Internship.
+</p>
