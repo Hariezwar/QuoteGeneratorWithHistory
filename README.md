@@ -208,52 +208,34 @@ The following checks help verify the main project requirements:
 
 ### 1. 🏠 Home Page
 
-<p align="center">
-  <img src="screenshots/homepage.png" alt="QuoteSphere Homepage" width="90%">
-</p>
+<img width="1920" height="1080" alt="Screenshot 2026-12-16 201745" src="https://github.com/user-attachments/assets/619eeae7-67b8-4ad4-a147-f27dd6f871df" />
 
 
 ### 2. ✨ Random Quote Generation
 
-<p align="center">
-  <img src="screenshots/random-quote.png" alt="Random Quote Generation" width="90%">
-</p>
+<img width="1920" height="1080" alt="Screenshot 2026-12-16 201804" src="https://github.com/user-attachments/assets/453b8d95-4c93-4814-9271-72b6469f55ef" />
 
-<p align="center"><em>A fresh inspirational quote displayed with its author's name.</em></p>
 
 ### 3. 📚 Recent Quote History
 
-<p align="center">
-  <img src="screenshots/quote-history.png" alt="Recent Quote History" width="90%">
-</p>
+<img width="1920" height="1080" alt="Screenshot 2026-12-16 201826" src="https://github.com/user-attachments/assets/87add640-6d82-4e90-a405-747b8dba87a3" />
 
-<p align="center"><em>The application displays recently generated and saved quotes.</em></p>
 
 ### 4. 🔄 Multiple Quotes Saved
 
-<p align="center">
-  <img src="screenshots/multiple-quotes.png" alt="Multiple Quotes Saved" width="90%">
-</p>
+<img width="1920" height="1080" alt="Screenshot 2026-12-16 201941" src="https://github.com/user-attachments/assets/c9362b06-ba26-44b4-9596-24f638ad5915" />
 
-<p align="center"><em>Quote history updates as new quotes are generated.</em></p>
+
 
 ### 5. 📋 Copy to Clipboard
 
-<p align="center">
-  <img src="screenshots/copy-quote.png" alt="Copy Quote" width="90%">
-</p>
+<img width="1920" height="1080" alt="Screenshot 2026-12-16 201914" src="https://github.com/user-attachments/assets/aa042a22-7076-4b79-b5c3-d6d8dbc57ae3" />
 
-<p align="center"><em>Copy a favourite quote with a single click.</em></p>
 
-### 6. ☁️ Live Application
+### 6. 🚫 No Repeating Quote
 
-<p align="center">
-  <img src="screenshots/live-demo.png" alt="QuoteSphere Deployed Application" width="90%">
-</p>
 
-<p align="center"><em>QuoteSphere deployed and accessible through Render.</em></p>
 
-> **Adding screenshots:** Create a folder named `screenshots` in your GitHub repository and upload your images using the filenames shown above. Alternatively, replace the image paths with your uploaded GitHub image URLs.
 
 ## ☁️ Deployment
 
