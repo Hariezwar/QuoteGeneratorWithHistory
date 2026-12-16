@@ -27,22 +27,6 @@
 
 ---
 
-## 🌐 Live Demo
-
-<p align="center">
-  <a href="https://quotegeneratorwithhistory.onrender.com">
-    <img src="https://img.shields.io/badge/QuoteSphere-Words_That_Inspire-7B61FF?style=for-the-badge&logo=googlechrome&logoColor=white" alt="QuoteSphere Live">
-  </a>
-</p>
-
-<p align="center">
-  <strong>🔗 <a href="https://quotegeneratorwithhistory.onrender.com">Open QuoteSphere</a></strong>
-</p>
-
-Experience QuoteSphere by generating random quotes, discovering inspiring thoughts, and viewing your recently saved quote history.
-
----
-
 ## 📌 About the Project
 
 **QuoteSphere – Words That Inspire** is a web-based Quote Generator application developed as part of the **VirtualWorks Full Stack Development Internship – Task 4**.
