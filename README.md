@@ -20,6 +20,10 @@
     <img src="https://img.shields.io/badge/🚀_EXPLORE_LIVE_DEMO-Visit_QuoteSphere-6C4CE4?style=for-the-badge" alt="Explore QuoteSphere">
   </a>
 </p>
+<p align="center">
+  <strong>🔗 <a href="https://quotegeneratorwithhistory.onrender.com">Open QuoteSphere</a></strong>
+</p>
+
 
 ---
 
